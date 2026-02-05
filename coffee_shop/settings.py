@@ -27,7 +27,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'django_extensions',
     'coffee_data',
-    'orders'
+    'orders',
 ]
 
 MIDDLEWARE = [

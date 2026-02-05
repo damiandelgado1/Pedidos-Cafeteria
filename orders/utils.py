@@ -2,23 +2,27 @@ from django.shortcuts import render
 from .models import NewOrder
 
 # create new order
-def create_order():
-    order_new = NewOrder.objects.create(
-        client = 'client_name',
-        coffee_new = 'coffee',
-        size = 'coffee_size',
-        order = 'order_type',
-        total_payment = 'price_total'
+def create_order(client, coffee, size, order, total):
+    return NewOrder.objects.create(
+        client = client,
+        coffee_new = coffee,
+        size = size,
+        order = order,
+        total_payment = total
     )
 
-    order_new.save()
-
-    return f"Nueva Orden: {order_new}"
-
 # Mostrar pedidos actuales
-
+def view_order():
+    return NewOrder.objects.all()
 
 # update exits order
-
+def update_order(order_id, new_status):
+    order_change = NewOrder.objects.get(id=order_id)
+    order_change = new_status
+    order_change.save()
+    return order_change
 
 # delete exists order
+def delete_order():
+    order_delete = NewOrder.objects.get(id=1)
+    order_delete.delete(client='client_name')

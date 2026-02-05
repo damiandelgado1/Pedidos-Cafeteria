@@ -6,4 +6,4 @@ class Coffee(models.Model):
     preparation_type = models.CharField(max_length=20)
 
     def __str__(self):
-        return f"Cafe: {self.coffee_name} | Tipo: {self.coffee_type} | Tamaño: {self.coffee_size} | Tipo de Preparado: {self.preparation_type}"
+        return f"Cafe: {self.coffee_name} | Tipo: {self.coffee_type} | Tipo de Preparado: {self.preparation_type}"
