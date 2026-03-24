@@ -1,7 +1,7 @@
 from django.contrib import admin
-from .models import NewOrder
+from .models import Order
 
-@admin.register(NewOrder)
-class CoffeeAdmin(admin.ModelAdmin):
-    list_display = ("client_name", "coffee", "coffee_size", "order_type", "price_total")
-    search_fields = ("client_name", "coffee", "order_type")
+@admin.register(Order)
+class OrderAdmin(admin.ModelAdmin):
+    list_display = ("client", "coffee", "size", "order", "price")
+    search_fields = ("client", "coffee", "order")
