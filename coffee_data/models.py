@@ -6,29 +6,24 @@ class Coffee(models.Model):
     preparation = models.CharField(max_length=20)
 
     def __str__(self):
-        print(f"Cafe: {self.name} | Tipo: {self.type} | Tipo de Preparado: {self.preparation}")
+        return f"Cafe: {self.name} | Tipo: {self.type} | Preparado: {self.preparation}"
 
     # View coffee's in the Shop for Name or Type
-    def show_coffee(coffee):
+    def show_coffee(self, name):
         coffee_view = Coffee.objects.all()
-        print(f"Cafe's disponibles {coffee_view}")
-
-        coffee_filter = Coffee.objects.filter(name=coffee)
-        print(f"Tipo de Cafe {coffee_filter}")
+        coffee_filter = Coffee.objects.filter(name=name)
+        
+        return coffee_view, coffee_filter
 
     # Create new coffee for Sales
-    def new_coffee(name, type, preparation):
-        coffee = Coffee.objects.create(
-            name=name,
-            type=type,
-            preparation=preparation
-        )
+    def new_coffee(self, name, type, preparation):
+        coffee = Coffee.objects.create(name=name, type=type, preparation=preparation)
 
         coffee.save()
-        print(f"Cafe creado: {coffee}")
+        return f"Cafe creado: {coffee}"
 
     # Delete Coffee by the Shop
-    def delete_coffee(id):
+    def delete_coffee(self, id):
         coffee_delete = Coffee.objects.get(pk=id)
         coffee_delete.delete()
-        print(f"Cafe eliminado {coffee_delete}")
+        return f"Cafe eliminado {coffee_delete}"
