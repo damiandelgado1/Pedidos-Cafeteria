@@ -21,6 +21,7 @@ methods. Soon append a DataBase with MySQL for storage data of the Coffee and Or
 
 ### Structure Project
 
+```text
 coffee_shop/        # Project 1: Main Project of Coffee Shop
 |
 |-- settings.py     # Config main
