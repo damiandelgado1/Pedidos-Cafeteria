@@ -1,8 +1,9 @@
 # Pedidos-Cafeteria
 
+### Description
 Backend Project to managment Delivery and Coffee's en the Coffee Shop (Simulated)
 
-The features of this Project
+### Features project
 
 Managment Coffee in the Shop
 - Show Coffee's sales
@@ -17,3 +18,20 @@ Manage the delivery Client's
 
 This project is development for apply and practicin concepts of Django as models and ORM
 methods. Soon append a DataBase with MySQL for storage data of the Coffee and Order's
+
+### Structure Project
+
+coffee_shop/        # Project 1: Main Project of Coffee Shop
+|
+|-- settings.py     # Config main
+|
+|-- coffee_data/    # App 1: Data of Coffees availability
+|   |...
+|
+|-- orders          # App 2: User Request
+|   |...
+|
+|-- database        # DataBase 1: Coffee's data and Request user
+|   |...
+|
+|-- manage.py
